@@ -1,0 +1,21 @@
+type Query {
+   students :  [Student]!
+}
+
+type Student {
+   studentId : ID!
+   name: String!
+   subjects : [Subject]!
+   course : Course!
+}
+
+type Subject {
+   subjectId : ID!
+   subjectName : String!
+}
+
+type Course {
+   courseId : ID!
+   courseName : String!
+   fees : Int!
+}
